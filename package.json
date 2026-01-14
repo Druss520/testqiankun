@@ -1,0 +1,21 @@
+{
+  "name": "@crawler/sub-app",
+  "version": "1.0.0",
+  "description": "爬虫统计子应用",
+  "scripts": {
+    "dev": "cross-env PORT=8000 max dev",
+    "build": "max build",
+    "start": "max dev"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^5.0.0",
+    "antd": "^5.0.0",
+    "cross-env": "^10.1.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@umijs/max": "^4.6.22",
+    "typescript": "^5.0.0"
+  }
+}
